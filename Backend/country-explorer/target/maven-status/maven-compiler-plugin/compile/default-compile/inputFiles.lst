@@ -1,0 +1,12 @@
+C:\LB-Projekt-M295_Vullnet_Ajro\Backend\country-explorer\src\main\java\ch\wiss\countryexplorer\model\Country.java
+C:\LB-Projekt-M295_Vullnet_Ajro\Backend\country-explorer\src\main\java\ch\wiss\countryexplorer\controller\LanguageController.java
+C:\LB-Projekt-M295_Vullnet_Ajro\Backend\country-explorer\src\main\java\ch\wiss\countryexplorer\model\Language.java
+C:\LB-Projekt-M295_Vullnet_Ajro\Backend\country-explorer\src\main\java\ch\wiss\countryexplorer\controller\CountryController.java
+C:\LB-Projekt-M295_Vullnet_Ajro\Backend\country-explorer\src\main\java\ch\wiss\countryexplorer\repository\LanguageRepository.java
+C:\LB-Projekt-M295_Vullnet_Ajro\Backend\country-explorer\src\main\java\ch\wiss\countryexplorer\CountryExplorerApplication.java
+C:\LB-Projekt-M295_Vullnet_Ajro\Backend\country-explorer\src\main\java\ch\wiss\countryexplorer\controller\PingController.java
+C:\LB-Projekt-M295_Vullnet_Ajro\Backend\country-explorer\src\main\java\ch\wiss\countryexplorer\model\Region.java
+C:\LB-Projekt-M295_Vullnet_Ajro\Backend\country-explorer\src\main\java\ch\wiss\countryexplorer\controller\RegionController.java
+C:\LB-Projekt-M295_Vullnet_Ajro\Backend\country-explorer\src\main\java\ch\wiss\countryexplorer\exception\GlobalExceptionHandler.java
+C:\LB-Projekt-M295_Vullnet_Ajro\Backend\country-explorer\src\main\java\ch\wiss\countryexplorer\repository\CountryRepository.java
+C:\LB-Projekt-M295_Vullnet_Ajro\Backend\country-explorer\src\main\java\ch\wiss\countryexplorer\repository\RegionRepository.java

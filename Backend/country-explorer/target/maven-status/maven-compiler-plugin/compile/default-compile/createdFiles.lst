@@ -1,0 +1,12 @@
+ch\wiss\countryexplorer\CountryExplorerApplication.class
+ch\wiss\countryexplorer\exception\GlobalExceptionHandler.class
+ch\wiss\countryexplorer\controller\PingController.class
+ch\wiss\countryexplorer\repository\CountryRepository.class
+ch\wiss\countryexplorer\controller\LanguageController.class
+ch\wiss\countryexplorer\model\Region.class
+ch\wiss\countryexplorer\repository\LanguageRepository.class
+ch\wiss\countryexplorer\controller\RegionController.class
+ch\wiss\countryexplorer\repository\RegionRepository.class
+ch\wiss\countryexplorer\model\Language.class
+ch\wiss\countryexplorer\model\Country.class
+ch\wiss\countryexplorer\controller\CountryController.class
